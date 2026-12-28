@@ -1,0 +1,29 @@
+Nom.: Construire TAISHA AI APK
+
+sur...:
+  workflow_dispatch:
+
+Emplois.:
+  Construire.:
+    runs-on: Ubuntu-Latest.
+
+    Étapes.:
+  -  -Obtenir le code source: Obtenir le code source
+Nom.utilisationstilisationsutilisations
+
+tilisationstilisations    utilisations :   actions/setup-java@v4  nom : Configurer Java - 
+        |: actions/setup-java@v4
+ : u..tilisations avec
+ Distribution. : T..... émurine. Distribution.: temurin.
+ Java-version : 17. version Java: 17
+
+ -: RR. 
+|R..r:: |:  c.. hmod +x gradlHMOD +X Gradlew. ||
+ c.
+ ./gradlew assembleDebug 
+
+HMOD +X Gradlew.nom.. . . nom :  
+n.
+S.
+S.
+S.
